@@ -1,0 +1,20 @@
+{
+  "name": "Belajar Gin",
+  "app": {
+    "mode": "development",
+    "base_url": "localhost",
+    "port": ":8080"
+  },
+  "migration": {
+    "db": {
+      "postgres": {
+        "db_host": "localhost",
+        "db_port": 5432,
+        "db_name": "belajar-gin",
+        "db_user": "sanbercode_go",
+        "db_password": "sanbercode_go",
+        "db_engine": "postgres"
+      }
+    }
+  }
+}
